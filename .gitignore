@@ -1,0 +1,14 @@
+# Ignore everything globally at the root
+/*
+
+# Allow only these specific directories and files
+!/sdk/
+!/hit-relay-core/
+!/.gitignore
+!/README.md
+
+# Ensure build artifacts and nodes modules inside allowed folders are ignored
+node_modules/
+.DS_Store
+*.log
+.env

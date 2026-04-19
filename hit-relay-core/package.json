@@ -1,0 +1,14 @@
+{
+  "name": "hitprotocol-relay-core",
+  "version": "1.0.0",
+  "description": "HIT-1.0 Local WebSocket Protocol Broker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "author": "HIT Protocol",
+  "license": "MIT"
+}
